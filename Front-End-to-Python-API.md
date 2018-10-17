@@ -1,3 +1,5 @@
+# Methods to Receive Data
+
 ## `POST` /language-list
 **Description**: Get a list of languages
 
@@ -79,5 +81,52 @@
 }
 ```
 
+***
+
+# Methods to Save Data
+
+***
+## `POST` /add-language
+**Description**: Add a new language
+### Request Payload Example 
+```
+{
+  "language_name": English
+}
+```
+### Response Payload Example
+```
+OK or error
+```
 
 
+***
+## `POST` /add-paradigm
+**Description**: Add a new paradigm
+### Request Payload Example 
+```
+{
+  "paradigm_name": English,
+  "slots": [root, past, present, future]
+}
+```
+### Response Payload Example
+```
+OK or error
+```
+
+
+***
+## `POST` /add-paradigm-words
+**Description**: Add a new set of words to a paradigm
+### Request Payload Example 
+```
+{
+  "root_word": run,
+  "words": [runs, running, ran]
+}
+```
+### Response Payload Example
+```
+OK or error
+```
