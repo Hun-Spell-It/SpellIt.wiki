@@ -144,13 +144,28 @@ $ git push origin [branch_name]
 
 2. On the main Hun-Spell-It/SpellIt page, click **Pull requests** and then select the pull request you'd like to review. 
 
-3. Click **Files Changed**. Hover over the line where you want to make a comment and click the blue comment icon. Type your comment.
+3. If you want to check out the pull request locally for testing, make note of the pull request ID, and the branch name that it is being merged from (i.e. username/branch-name)
 
-4. Click either **Start a review** or **Add review comment**
+4. Then from the command line run 
 
-5. Click **Review changes** and then type a comment summarizing your feedback. 
+```shell
+$ git fetch upstream pull/ID/head:BRANCHNAME
+```
 
-6. Select whether the reivew is a **Comment**, **Approve**, or **Request Changes** and then submit the review.
+5. You can then switch to the new branch by running
+
+```shell
+$ git checkout BRANCHNAME
+```
+For more detail, see **[Checking Out Pull Requests](https://help.github.com/articles/checking-out-pull-requests-locally/)**
+
+6. Click **Files Changed**. Hover over the line where you want to make a comment and click the blue comment icon. Type your comment.
+
+7. Click either **Start a review** or **Add review comment**
+
+8. Click **Review changes** and then type a comment summarizing your feedback. 
+
+9. Select whether the reivew is a **Comment**, **Approve**, or **Request Changes** and then submit the review.
 
 #### Adjusting Your Pull Request
 
