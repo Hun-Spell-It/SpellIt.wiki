@@ -57,7 +57,7 @@ Example.JSON
 
 **WebtoHunspell.hs** expects a directory where all of the input JSON files are located.  This means that you need to create an empty directory (_mkdir somedirectoryname_) and move the JSON input files you have created into this directory. 
 
-# Step 3: Run WebtoHunspell.hs
+## Step 3: Run WebtoHunspell.hs
 
 Since **WebtoHunspell.hs** is written in Haskell, it can be run in several different ways.
 
