@@ -144,4 +144,3 @@ The following are a couple of pretty simple example input files:
    }]
 }
 ```
-Author: [Matthew Mosior](https://github.com/Matthew-Mosior)
