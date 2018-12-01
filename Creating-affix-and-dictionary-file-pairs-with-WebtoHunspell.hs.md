@@ -9,7 +9,10 @@ This article assumes the following prerequisites have been met:
  - A copy of the most recent version of **WebtoHunspell.hs** (can be found within this repository).
  - The Glorious Glasgow Haskell Compilation System (GHC), version **8.2.2** or newer.
  - All libraries that are imported in **WebtoHunspell.hs** have been installed locally.
-   - You can use the following command to install the requisite libraries: **cabal install library-name**
+   - You can use the following command to install the requisite libraries:
+     ```
+     $ cabal install library-name
+     ```
 
 # Getting Affix and Dictionary File Pairs from WebtoHunspell.hs
 
