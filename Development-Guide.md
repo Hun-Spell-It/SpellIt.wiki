@@ -136,7 +136,7 @@ $ git push origin [branch_name]
 
 4. Submit the pull request from your branch to SpellIt's `develop` branch.
 
-5. In the body of the PR, include a detailed summary of the changes you made, and why. Also include who you expect to review your code, by using `@USERNAME` of the requrired reviewer. Only one review is required for merging to `develop`, while three are required for `master`. If you wish to tag the whole team, you may also use the command `@Hun-Spell-It/csci5030`.
+5. In the body of the PR, include a detailed summary of the changes you made, and why. Also include who you expect to review your code, by using `@USERNAME` of the required reviewer. Only one review is required for merging to `develop`, while three are required for `master`. If you wish to tag the whole team, you may also use the command `@Hun-Spell-It/teamname`.
 
 #### Performing Code Reviews
 
@@ -165,7 +165,7 @@ For more detail, see **[Checking Out Pull Requests](https://help.github.com/arti
 
 8. Click **Review changes** and then type a comment summarizing your feedback. 
 
-9. Select whether the reivew is a **Comment**, **Approve**, or **Request Changes** and then submit the review.
+9. Select whether the review is a **Comment**, **Approve**, or **Request Changes** and then submit the review.
 
 #### Adjusting Your Pull Request
 
