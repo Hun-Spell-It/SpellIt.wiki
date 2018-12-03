@@ -62,7 +62,7 @@ $ git pull --rebase upstream develop
 
 This pulls in the most recent changes on the official develop branch, without a commit to your local repo.
 
-3. Pusn the updated develop branch to your GitHub fork
+3. Push the updated develop branch to your GitHub fork
 ```shell
 $git push origin develop
 ```
