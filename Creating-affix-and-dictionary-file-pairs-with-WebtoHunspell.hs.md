@@ -20,7 +20,7 @@ Generating affix and dictionary file pairs using WebtoHunspell.hs is a fairly si
 
 ## Step 1: Creating the JSON input(s).
 
-This step ensures that the paradigm information that will be used to generate affix and dictionary files is in the format that **WebtoHunspell.hs** requires.  The input you feed **WebtoHunspell.hs** should be separated on the level of **paradigm** (part of speech).  This means that you will need to have as many JSON inputs files as there are paradigms. 
+This step ensures that the paradigm information that will be used to generate affix and dictionary files is in the format that **WebtoHunspell.hs** requires.  The input you feed **WebtoHunspell.hs** should be separated on the level of **paradigm** (part of speech).  This means that you will need to have as many JSON inputs as there are paradigms. 
 
 Essentially, three fields are required for this particular JSON schema:  
 1. Name of the language paradigm (single string).
