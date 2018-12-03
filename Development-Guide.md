@@ -99,7 +99,7 @@ $ git push origin [new_branch_name]
 
 2. Use `git status` to see unstaged files.
 
-3. Add the files you wish to update using `git add path/to/desiredfile.txt` or use `git add .` to add all unstaged files
+3. Add the files you wish to update using `git add path/to/desiredfile.txt` or use `git add --all` to add all unstaged files
 
 4. Commit your edits using `git commit -m "Your short message here"`. 
 
