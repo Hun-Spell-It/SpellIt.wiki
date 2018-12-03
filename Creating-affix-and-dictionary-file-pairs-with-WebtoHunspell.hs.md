@@ -18,7 +18,7 @@ This article assumes the following prerequisites have been met:
 
 Generating affix and dictionary file pairs using WebtoHunspell.hs is a fairly simple three-step process.
 
-## Step 1: Creating the JSON input file(s).
+## Step 1: Creating the JSON input(s).
 
 This step ensures that the paradigm information that will be used to generate affix and dictionary files is in the format that **WebtoHunspell.hs** requires.  The input you feed **WebtoHunspell.hs** should be separated on the level of **paradigm** (part of speech).  This means that you will need to have as many JSON inputs files as there are paradigms. 
 
@@ -27,7 +27,7 @@ Essentially, three fields are required for this particular JSON schema:
 2. The slots that are present in said paradigm (any number of strings).
 3. The words that you would like the affix and dictionary files to be modelled after. (any number of sub-documents).
 
-Below is the required format for the JSON input files:
+Below is the required format for the JSON inputs:
 
 Example.JSON
 
@@ -56,9 +56,9 @@ Example.JSON
 }
 ```
 
-## Step 2: Place all JSON Input Files in an Empty Directory
+## Step 2: Place all JSON Inputs in an Empty Directory
 
-**WebtoHunspell.hs** expects a directory where all of the input JSON files are located.  This means that you need to create an empty directory (_mkdir somedirectoryname_) and move the JSON input files you have created into this directory. 
+**WebtoHunspell.hs** expects a directory where all of the JSON inputs are located.  This means that you need to create an empty directory (_mkdir somedirectoryname_) and move the JSON inputs you have created into this directory. 
 
 ## Step 3: Run WebtoHunspell.hs
 
@@ -86,9 +86,9 @@ $ hunspell -d out
 ```
 
 
-# Example JSON Input Files
+# Example JSON Inputs
 
-The following are a couple of pretty simple example input files:
+The following are a couple of pretty simple example inputs:
 
 ```
 {
