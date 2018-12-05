@@ -1,3 +1,7 @@
 # Welcome to the SpellIt wiki!
 
-This wiki will serve to document and help with the project.
+**Check out the sidebar for helpful guides ----->**
+
+Or jump to a helpful link quickly here:
+
+* 
