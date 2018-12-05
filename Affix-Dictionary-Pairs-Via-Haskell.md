@@ -11,7 +11,7 @@ This article assumes the following prerequisites have been met:
  - All libraries that are imported in **WebtoHunspell.hs** have been installed locally.
    - You can use the following command to install the requisite libraries:
      ```
-     $ cabal install library-name
+     $ cabal install --only-dependencies
      ```
 
 # Getting Affix and Dictionary File Pairs from WebtoHunspell.hs
