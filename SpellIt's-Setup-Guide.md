@@ -56,6 +56,9 @@ Run `ng e2e` to execute the end-to-end tests via [Protractor](http://www.protrac
 ## Further help
 
 To get more help on the Angular CLI use `ng help` or go check out the [Angular CLI README](https://github.com/angular/angular-cli/blob/master/README.md).
+
+***
+
 </details>
 
 # **Python Setup**
@@ -66,6 +69,9 @@ To get more help on the Angular CLI use `ng help` or go check out the [Angular C
 ***
 ## Stuff Here
 
+
+***
+
 </details>
 
 # **Haskell Setup**
@@ -74,6 +80,17 @@ To get more help on the Angular CLI use `ng help` or go check out the [Angular C
 
 
 ***
-## Stuff Here
+## Installing Haskell
+We could write out a guide about how to do this, but fortunately, someone already did! Check it out here and follow instructions to get version 8.2.2 or newer: [Haskell's Website](https://www.haskell.org/downloads)
+
+## Installing Dependencies
+All libraries that are imported in **WebtoHunspell.hs** must be installed locally.
+You can use the following command to install the requisite libraries:
+     
+```
+$ cabal install --only-dependencies
+```
+
+***
 
 </details>
